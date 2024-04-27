@@ -41,7 +41,7 @@ Strengths: Excellent noise performance and dynamic range.
 Weaknesses: Cropped sensor limits the field of view.
 ### Primary Lenses:
 Nikon AF-S NIKKOR 14-24mm f/2.8G ED and Sigma 18-35mm f/1.8 DC HSM Art.
-###Additional Equipment:
+### Additional Equipment:
 Star Tracker and Light Pollution Filter for enhanced night sky clarity.
 
 ## Sony A7 III
