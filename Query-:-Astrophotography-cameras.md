@@ -25,11 +25,11 @@ Price: Around $700 (body only)
 Strengths: Affordable and decent at low light for entry-level.
 
 Weaknesses: Limited advanced features for specialized astrophotography.
-### Primary Lenses:
+#### Primary Lenses:
 Nikon AF-S NIKKOR 14-24mm f/2.8G ED: High-quality wide-angle.
 
 Tokina 11-16mm f/2.8 AT-X116 Pro DX II: Great value for APS-C.
-### Additional Equipment:
+#### Additional Equipment:
 Tripod and Remote Shutter Release to minimize camera shake.
 
 ## Mid-Range
@@ -39,9 +39,9 @@ Price: Around $1,000 (body only)
 Strengths: Excellent noise performance and dynamic range.
 
 Weaknesses: Cropped sensor limits the field of view.
-### Primary Lenses:
+#### Primary Lenses:
 Nikon AF-S NIKKOR 14-24mm f/2.8G ED and Sigma 18-35mm f/1.8 DC HSM Art.
-### Additional Equipment:
+#### Additional Equipment:
 Star Tracker and Light Pollution Filter for enhanced night sky clarity.
 
 ## Sony A7 III
@@ -50,7 +50,7 @@ Price: Around $2,000 (body only)
 Strengths: Full-frame sensor, high ISO capabilities.
 
 Weaknesses: Complex menu system and battery life.
-### Primary Lenses:
+#### Primary Lenses:
 Sony FE 16-35mm f/2.8 GM and Samyang/Rokinon AF 18mm f/2.8 FE.
 #### Additional Equipment:
 Star Tracker and Extra Batteries.
@@ -79,14 +79,14 @@ Nikon AF-S NIKKOR 14-24mm f/2.8G ED and Sigma 14mm f/1.8 DG HSM Art.
 #### Additional Equipment:
 Long Exposure Noise Reduction Software.
 
-## Canon EOS 5D Mark IV
+### Canon EOS 5D Mark IV
 
 Price: Around $2,500 (body only)
 
 Strengths: Color accuracy, versatility.
 
 Weaknesses: Not specifically designed for astrophotography.
-### Primary Lenses:
+#### Primary Lenses:
 Canon EF 16-35mm f/2.8L III USM and Samyang/Rokinon 24mm f/1.4 ED AS IF UMC.
 #### Additional Equipment:
 Filter Kit for Astrophotography.
