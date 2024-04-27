@@ -44,7 +44,7 @@ Nikon AF-S NIKKOR 14-24mm f/2.8G ED and Sigma 18-35mm f/1.8 DC HSM Art.
 #### Additional Equipment:
 Star Tracker and Light Pollution Filter for enhanced night sky clarity.
 
-## Sony A7 III
+### Sony A7 III
 Price: Around $2,000 (body only)
 
 Strengths: Full-frame sensor, high ISO capabilities.
