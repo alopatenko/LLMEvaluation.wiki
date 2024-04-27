@@ -1,4 +1,8 @@
 ## Your query : Astrophotography cameras
+### Choosing the Right Camera
+When selecting a camera for astrophotography, consider what type of celestial objects you aim to shoot, your existing equipment (especially lenses), and whether you'll use the camera for other types of photography. Budget is obviously a major factor, but it's also wise to consider future-proofing your purchase as much as possible, especially as you grow in your astrophotography skills.
+
+Final Tip: Check if the camera has a "bulb" mode for managing long exposures and the ability to connect to a remote or timer, which helps in reducing camera shake during those long exposures essential for astrophotography.
 
 ## Entry-Level
 ### Canon EOS Ra
