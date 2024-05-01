@@ -1,7 +1,7 @@
 - User 
 _i want to start astrophotography hobby. i am a beginner. do not want to invest a lot.  what would you recommend to buy. i already have canon mirrorless camera and several lenses_
 - Assistant 
-_Great to hear that you're interested in starting astrophotography and already have a Canon mirrorless camera! Here's a cost-effective way to enhance your setup for astrophotography without making a heavy investment  _
+Great to hear that you're interested in starting astrophotography and already have a Canon mirrorless camera! Here's a cost-effective way to enhance your setup for astrophotography without making a heavy investment  
 _Tripod A sturdy tripod is essential for astrophotography to ensure stability during long exposures. I recommend the Manfrotto Befree Advanced Tripod for its balance of stability, portability, and price. It's priced around 90._
 _Star Tracker   For capturing clearer night skies and achieving better results with longer exposures, a star tracker is very beneficial. The Sky-Watcher Star Adventurer Pro Pack is an excellent choice for beginners. It's user-friendly and priced around 00._
 _Remote Shutter Release   To minimize camera shake when triggering long exposures, a remote shutter release is a must. The Canon Remote Controller RC-6 is compatible with most Canon mirrorless cameras and costs about 0._
