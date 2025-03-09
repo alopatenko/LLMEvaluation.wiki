@@ -4,6 +4,7 @@
 ## Conversational Search
 ## Multi Turn
 ## Query Clarification
+## Personalization
 ## Embeddings
 ## Recommender Engines
 ## Discovery
