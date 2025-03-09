@@ -1,0 +1,9 @@
+# LLM and Search and Recommender Engines
+## Search Surveys
+- A Survey of Conversational Search, Oct 2024, [arxiv](https://arxiv.org/abs/2410.15576v1)
+## Conversational Search
+## Multi Turn
+## Query Clarification
+## Embeddings
+## Recommender Engines
+## Discovery
