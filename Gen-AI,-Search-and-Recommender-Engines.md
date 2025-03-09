@@ -5,6 +5,7 @@
 ## Multi Turn
 ## Query Clarification
 ## Personalization
+## Multi modal
 ## Embeddings
 ## Recommender Engines
 ## Discovery
