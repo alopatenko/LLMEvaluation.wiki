@@ -9,3 +9,5 @@
 ## Embeddings
 ## Recommender Engines
 ## Discovery
+## Industrial approached
+- ZeroEntropy 🔎 - Advanced AI Search Over Complex Documents [launch doc](https://www.ycombinator.com/launches/MZf-zeroentropy-advanced-ai-search-over-complex-documents)
